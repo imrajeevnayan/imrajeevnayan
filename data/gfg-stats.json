@@ -1,14 +1,14 @@
 {
   "status": "success",
-  "lastUpdated": "2026-12-27 12:37 UTC",
+  "lastUpdated": "2026-12-27 17:39 UTC",
   "data": {
-    "score": 2761,
-    "solved": 1004,
+    "score": 2767,
+    "solved": 1009,
     "rank": 0,
     "streak": 5,
     "school": 0,
     "basic": 215,
-    "easy": 368,
+    "easy": 373,
     "medium": 388,
     "hard": 33
   }
